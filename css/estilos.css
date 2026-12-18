@@ -9,6 +9,7 @@ body {
 }
 
 .fondo-vivienda {
+    background-color: #f1f5f9;
     background-image: url("../img/fondo1.jpg");
     background-position: top left;
     background-attachment: fixed;
@@ -50,6 +51,7 @@ body {
     margin: 0;
     padding: 0;
     display: flex;
+    flex-wrap: wrap;
     gap: 10px;
 }
 
@@ -72,35 +74,24 @@ body {
 .contenedor {
     max-width: 960px;
     margin: 20px auto;
-    padding-top: 10px;
+    padding: 10px 12px 0;
 }
 
 .titulo-seccion {
     text-align: center;
     margin-top: 0;
-    text-decoration: underline;
-    text-underline-offset: 2px;
 }
 
-.lista-tarjetas {
-    display: flex;
-    flex-direction: column;
-}
-
-.tarjeta-vivienda {
-    background-color: #ffffff;
-    border: 5px solid #cbd5e1;
-    padding: 20px;
-    border-radius: 25px;
-    margin-bottom: 15px;
-    margin-top: 14px;
-}
-
+.tarjeta-vivienda,
 .tarjeta-tabla {
     background-color: #ffffff;
     border: 5px solid #cbd5e1;
     padding: 20px;
     border-radius: 25px;
+}
+
+.tarjeta-vivienda {
+    margin: 14px 0 15px;
 }
 
 .cabecera-ficha {
@@ -170,7 +161,11 @@ body {
     background-color: #1e40af;
     color: #ffffff;
     text-decoration: none;
+    border: none;
     border-radius: 4px;
+    font-family: inherit;
+    font-size: 16px;
+    cursor: pointer;
 }
 
 .boton:hover,
@@ -218,6 +213,43 @@ body {
     text-align: right;
 }
 
+/* Hito 3: formulario de solicitud de visita */
+.formulario-visita fieldset {
+    margin-bottom: 15px;
+    padding: 12px;
+    border: 2px solid #cbd5e1;
+    border-radius: 8px;
+}
+
+.formulario-visita legend {
+    font-weight: bold;
+    color: #1e40af;
+}
+
+.formulario-visita label {
+    display: block;
+    margin-top: 8px;
+}
+
+.opcion-grupo label {
+    display: inline;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    width: 100%;
+    padding: 8px;
+    font-size: 16px;
+}
+
+.formulario-visita input:focus,
+.formulario-visita select:focus,
+.formulario-visita textarea:focus,
+.formulario-visita button:focus {
+    outline: 2px solid #000000;
+}
+
 .pie {
     background-color: #ffffff;
     border-top: 5px solid #1e40af;
@@ -235,7 +267,8 @@ body {
         padding: 12px;
     }
 
-    .tarjeta-vivienda {
+    .tarjeta-vivienda,
+    .tarjeta-tabla {
         padding: 14px;
     }
 }
