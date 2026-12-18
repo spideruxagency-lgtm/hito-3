@@ -80,6 +80,20 @@
                     </fieldset>
 
                     <fieldset>
+                        <legend>Modalidad de la visita (elige una opción, obligatorio)</legend>
+
+                        <div class="opcion-grupo">
+                            <input type="radio" id="mod-presencial" name="modalidad" value="presencial" required>
+                            <label for="mod-presencial">Presencial en la vivienda</label>
+                        </div>
+
+                        <div class="opcion-grupo">
+                            <input type="radio" id="mod-videollamada" name="modalidad" value="videollamada">
+                            <label for="mod-videollamada">Videollamada en directo</label>
+                        </div>
+                    </fieldset>
+                    
+                    <fieldset>
                         <legend>Preferencias para la visita (selección múltiple, opcional)</legend>
                         <div class="opcion-grupo">
                             <input type="checkbox" id="pref-accesibilidad" name="preferencias" value="accesibilidad">
