@@ -3,11 +3,11 @@
 
     <head>
         <meta charset="UTF-8">
-        <title>MetroCuadrado</title>
+        <title>MetroCuadrado - Solicitar visita</title>
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="copyright" content="MetroCuadrado">
         <meta name="author" content="Moreno y Guzman">
-        <meta name="description" content="Formulario de Visita">
+        <meta name="description" content="Formulario de solicitud de visita a viviendas de MetroCuadrado">
         <link rel="stylesheet" href="css/estilos.css">
     </head>
 
@@ -25,32 +25,117 @@
                 <ul>
                     <li><a href="index.html">Inicio</a></li>
                     <li><a href="viviendas.html">Catálogo de viviendas</a></li>
+                    <li><a href="visita.html">Solicitar visita</a></li>
                 </ul>
             </nav>
         </header>
 
         <main class="contenedor">
             <section class="apartado tarjeta-vivienda">
-                <h2 class="titulo-seccion">Formulario de Visita</h2>
+                <h2 class="titulo-seccion">Solicitud de visita</h2>
 
-                <article class="apartado">
-                    <form action="confirmacion.html" method="get">
-                        <fieldset>
-                            <legend>Datos de contacto</legend>
-                            <label for="nombre">Nombre</label>
-                            <input type="text" id="nombre" name="nombre" required>
-                            <label for="correo">Correo</label>
-                            <input type="email" id="correo" name="correo" placeholder="tu@correo.es">
-                            <div class="input-container">
-  <i class="material-icons input-icon">email</i>
-  <input type="text" class="icon-input" placeholder="Email">
-</div>
-                        </fieldset>
-                        <p>
-                            <button type="submit">Enviar solicitud</button>
-                        </p>
-                    </form>
-                </article>
+                <p class="aviso">
+                    <strong>Aviso académico:</strong> Este formulario es una demostración local sin servidor. Utiliza únicamente datos ficticios y no introduzcas contraseñas ni información personal real.
+                </p>
+
+                <p class="aviso limitacion">
+                    <strong>Actualización de disponibilidad:</strong> El <strong>Apartamento "El Guti"</strong> está actualmente <strong>alquilado</strong> y no admite nuevas solicitudes de visita. Como alternativa disponible te recomendamos <a href="vivienda-02.html">Casa Croquetas</a>.
+                </p>
+
+                <form class="formulario-visita" action="confirmacion.html" method="get">
+                    <fieldset>
+                        <legend>Datos de contacto</legend>
+
+                        <div class="campo">
+                            <label for="nombre">Nombre y apellidos (obligatorio)</label>
+                            <input type="text" id="nombre" name="nombre" maxlength="80" placeholder="Ej.: Ana López" required>
+                        </div>
+
+                        <div class="campo">
+                            <label for="correo">Correo electrónico (obligatorio)</label>
+                            <input type="email" id="correo" name="correo" placeholder="nombre@ejemplo.es" required>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Vivienda y horario preferido</legend>
+
+                        <div class="campo">
+                            <label for="vivienda">Vivienda que deseas visitar (obligatorio)</label>
+                            <select id="vivienda" name="vivienda" required>
+                                <option value="">-- Selecciona una vivienda disponible --</option>
+                                <option value="casa-croquetas">Casa Croquetas — 500.000 € (Disponible)</option>
+                                <option value="el-guti" disabled>Apartamento "El Guti" — ALQUILADA (No disponible para visitas)</option>
+                            </select>
+                        </div>
+
+                        <div class="campo">
+                            <label for="fecha">Fecha preferida (obligatorio)</label>
+                            <input type="date" id="fecha" name="fecha" required>
+                        </div>
+
+                        <div class="campo">
+                            <label for="franja">Franja horaria preferida (obligatorio)</label>
+                            <select id="franja" name="franja" required>
+                                <option value="">-- Elige una franja horaria --</option>
+                                <option value="manana">Mañana (09:30 - 13:30)</option>
+                                <option value="mediodia">Mediodía (13:30 - 16:00)</option>
+                                <option value="tarde">Tarde (16:00 - 20:00)</option>
+                            </select>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Modalidad de la visita (elige una opción, obligatorio)</legend>
+
+                        <div class="opcion-grupo">
+                            <input type="radio" id="mod-presencial" name="modalidad" value="presencial" required>
+                            <label for="mod-presencial">Presencial en la vivienda</label>
+                        </div>
+
+                        <div class="opcion-grupo">
+                            <input type="radio" id="mod-videollamada" name="modalidad" value="videollamada">
+                            <label for="mod-videollamada">Videollamada en directo</label>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Preferencias para la visita (selección múltiple, opcional)</legend>
+
+                        <div class="opcion-grupo">
+                            <input type="checkbox" id="pref-accesibilidad" name="preferencias" value="accesibilidad">
+                            <label for="pref-accesibilidad">Comprobar accesibilidad y ascensor</label>
+                        </div>
+
+                        <div class="opcion-grupo">
+                            <input type="checkbox" id="pref-entorno" name="preferencias" value="entorno">
+                            <label for="pref-entorno">Recorrer entorno y zonas exteriores</label>
+                        </div>
+
+                        <div class="opcion-grupo">
+                            <input type="checkbox" id="pref-gastos" name="preferencias" value="gastos">
+                            <label for="pref-gastos">Revisar gastos de mantenimiento</label>
+                        </div>
+
+                        <div class="opcion-grupo">
+                            <input type="checkbox" id="pref-planos" name="preferencias" value="planos">
+                            <label for="pref-planos">Disponer de planos durante la visita</label>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Información adicional (opcional)</legend>
+
+                        <div class="campo">
+                            <label for="observaciones">Observaciones</label>
+                            <textarea id="observaciones" name="observaciones" rows="4" maxlength="400" placeholder="Indica si acudes acompañado o cualquier duda sobre la vivienda."></textarea>
+                        </div>
+                    </fieldset>
+
+                    <p>
+                        <button type="submit" class="boton">Enviar solicitud de visita</button>
+                    </p>
+                </form>
             </section>
         </main>
 
