@@ -35,7 +35,7 @@
                 <h2 class="titulo-seccion">Solicitud de visita</h2>
                 
                 <p class="aviso limitacion">
-                    <strong>Actualización de disponibilidad:</strong> El <strong>Apartamento "El Guti"</strong> está actualmente <strong>alquilado</strong> y no admite nuevas solicitudes de visita. Como alternativa disponible te recomendamos <a href="vivienda-02.html">Casa Croquetas</a>.
+                    El Apartamento 'El Guti' <strong>ya está alquilado</strong>. Si te interesa, puedes mirar <a href="vivienda-02.html">Casa Croquetas</a>.
                 </p>
 
                 <form class="formulario-visita" action="confirmacion.html" method="get">
@@ -43,19 +43,19 @@
                         <legend>Datos de contacto</legend>
                         <div class="campo">
                             <label for="nombre">Nombre y apellidos (obligatorio)</label>
-                            <input type="text" id="nombre" name="nombre" maxlength="80" placeholder="Ej.: Ana López" required>
+                            <input type="text" id="nombre" name="nombre" maxlength="80" required>
                         </div>
 
                         <div class="campo">
                             <label for="correo">Correo electrónico (obligatorio)</label>
-                            <input type="email" id="correo" name="correo" placeholder="nombre@ejemplo.es" required>
+                            <input type="email" id="correo" name="correo" required>
                         </div>
                     </fieldset>
 
                     <fieldset>
                         <legend>Vivienda y horario preferido</legend>
                         <div class="campo">
-                            <label for="vivienda">Vivienda que deseas visitar (obligatorio)</label>
+                            <label for="vivienda">Vivienda que quieres visitar (obligatorio)</label>
                             <select id="vivienda" name="vivienda" required>
                                 <option value="">-- Selecciona una vivienda disponible --</option>
                                 <option value="casa-croquetas">Casa Croquetas — 500.000 € (Disponible)</option>
@@ -76,19 +76,6 @@
                                 <option value="mediodia">Mediodía (13:30 - 16:00)</option>
                                 <option value="tarde">Tarde (16:00 - 20:00)</option>
                             </select>
-                        </div>
-                    </fieldset>
-
-                    <fieldset>
-                        <legend>Modalidad de la visita (elige una opción, obligatorio)</legend>
-                        <div class="opcion-grupo">
-                            <input type="radio" id="mod-presencial" name="modalidad" value="presencial" required>
-                            <label for="mod-presencial">Presencial en la vivienda</label>
-                        </div>
-
-                        <div class="opcion-grupo">
-                            <input type="radio" id="mod-videollamada" name="modalidad" value="videollamada">
-                            <label for="mod-videollamada">Videollamada en directo</label>
                         </div>
                     </fieldset>
 
