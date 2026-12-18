@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>MetroCuadrado - Novedades del catálogo</title>
+    <link>https://metrocuadrado.example/</link>
+    <description>Altas, cambios de precio y actualizaciones de disponibilidad en el Barrio Energuia.</description>
+    <language>es</language>
+
+    <item>
+      <title>Alta: Casa Croquetas en el Barrio Energuia</title>
+      <link>https://metrocuadrado.example/vivienda-02.html</link>
+      <description>Nueva incorporación al catálogo con 420 m², 4 habitaciones y ascensor (500.000 €).</description>
+      <guid isPermaLink="false">metrocuadrado-alta-vivienda-02</guid>
+      <pubDate>Mon, 07 Sep 2026 09:00:00 +0200</pubDate>
+    </item>
+
+    <item>
+      <title>Cambio de precio: Apartamento "El Guti"</title>
+      <link>https://metrocuadrado.example/vivienda-01.html</link>
+      <description>Actualización de tarifa de referencia a 269.000 € (67 m² y 4 habitaciones).</description>
+      <guid isPermaLink="false">metrocuadrado-precio-vivienda-01</guid>
+      <pubDate>Wed, 16 Sep 2026 11:30:00 +0200</pubDate>
+    </item>
+
+    <item>
+      <title>Cambio de disponibilidad: Apartamento "El Guti"</title>
+      <link>https://metrocuadrado.example/vivienda-01.html</link>
+      <description>Revisión del estado del anuncio en el catálogo; consulta alternativas disponibles antes de solicitar visita.</description>
+      <guid isPermaLink="false">metrocuadrado-estado-vivienda-01</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0100</pubDate>
+    </item>
+  </channel>
+</rss>
