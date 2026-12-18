@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+
+    <head>
+        <meta charset="UTF-8">
+        <title>MetroCuadrado</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="copyright" content="MetroCuadrado">
+        <meta name="author" content="Moreno y Guzman">
+        <meta name="description" content="Formulario de Visita">
+        <link rel="stylesheet" href="css/estilos.css">
+    </head>
+
+    <body class="fondo-vivienda">
+        <header class="cabecera">
+            <a href="index.html">
+                <img src="./img/logo.jpg" width="100" height="100" alt="Logo de MetroCuadrado" class="logo">
+            </a>
+            <div class="titulo-web">
+                <h1>MetroCuadrado</h1>
+                <p class="lema">¡Cada metro cuenta!</p>
+            </div>
+
+            <nav class="menu-nav">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="viviendas.html">Catálogo de viviendas</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="contenedor">
+            <section class="apartado tarjeta-vivienda">
+                <h2 class="titulo-seccion">Formulario de Visita</h2>
+
+                <article class="apartado">
+                    <form action="confirmacion.html" method="get">
+                        <fieldset>
+                            <legend>Datos de contacto</legend>
+                            <label for="nombre">Nombre</label>
+                            <input type="text" id="nombre" name="nombre" required>
+                            <label for="correo">Correo</label>
+                            <input type="email" id="correo" name="correo" placeholder="tu@correo.es">
+                            <div class="input-container">
+  <i class="material-icons input-icon">email</i>
+  <input type="text" class="icon-input" placeholder="Email">
+</div>
+                        </fieldset>
+                        <p>
+                            <button type="submit">Enviar solicitud</button>
+                        </p>
+                    </form>
+                </article>
+            </section>
+        </main>
+
+        <footer class="pie">
+            <p>&copy; 2026 METROCUADRADO</p>
+            <p>David Moreno y Francisco Guzman</p>
+        </footer>
+    </body>
+</html>
